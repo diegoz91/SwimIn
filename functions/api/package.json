@@ -8,7 +8,7 @@
     "node": ">=24"
   },
   "dependencies": {
-    "node-appwrite": "^31.0.0"
+    "node-appwrite": "^32.5.0"
   },
   "scripts": {
     "test": "node --test test/*.test.js"
